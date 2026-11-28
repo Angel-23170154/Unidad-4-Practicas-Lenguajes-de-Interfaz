@@ -8,6 +8,6 @@
 * **Docente:** Dr. José Luis Medina Jiménez
 
 ## Índice de Prácticas
-1. [Posicionamiento del cursor y cambio de colores en consola](./Practica1.asm)
-2. [Programación híbrida entre C y ensamblador](./Practica2.asm)
-3. [Consulta de unidades de almacenamiento y detección de una nueva unidad](./Practica3.asm)
+1. [Posicionamiento del cursor y cambio de colores en consola](./practica1.asm)
+2. [Programación híbrida entre C y ensamblador](./practica2.asm)(./practica2.c)
+3. [Consulta de unidades de almacenamiento y detección de una nueva unidad](./practica3.asm)
